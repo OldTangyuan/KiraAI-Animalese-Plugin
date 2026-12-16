@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>动物语 · Animalese</title>
+<link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+<header>
+  <div>
+    <h1>动物语 · Animalese</h1>
+    <div class="sub">Voice Gallery</div>
+  </div>
+  <div class="row">
+    <span class="pill" id="status">读取音色…</span>
+    <button id="refresh" class="ghost">刷新</button>
+  </div>
+</header>
+
+<section class="card">
+  <h2>当前配置</h2>
+  <div class="current">
+    <div>
+      <div class="current-name" id="cur-name">—</div>
+      <div class="current-meta" id="cur-meta"></div>
+      <div class="current-meta">换参数到「插件 → 配置」：启用会话 / 音色预设 / 音库 / 音库根目录 / 音高 / 语速 / 抖动 / 声调 / 停顿 / 音量 / 音色。</div>
+    </div>
+    <div id="cur-player" class="row"></div>
+  </div>
+</section>
+
+<section class="card">
+  <h2>音色库</h2>
+  <div class="grid" id="grid"></div>
+  <div class="foot" id="demo-line"></div>
+</section>
+
+<section class="card">
+  <h2>音库</h2>
+  <div class="banks" id="banks"></div>
+  <div class="feed" id="feed"></div>
+  <div class="bake">
+    <div class="bake-head">本机生成音库（离线，用 Windows 系统语音）</div>
+    <div class="row">
+      <select id="bake-voice"></select>
+      <button id="bake-start" class="primary">开始生成</button>
+      <span class="hint" id="bake-hint"></span>
+    </div>
+    <div class="progress"><div class="bar" id="bake-bar"></div></div>
+    <div class="hint" id="bake-deps" style="display:none"></div>
+  </div>
+  <div class="row">
+    <input type="file" id="zip-file" accept=".zip" />
+    <button id="install-zip">上传安装</button>
+  </div>
+  <div class="row" style="margin-top:10px">
+    <input type="text" id="zip-url" placeholder="音库 zip 的 http(s) 链接" />
+    <button id="install-url">下载安装</button>
+  </div>
+  <div class="status-line" id="bank-status"></div>
+  <div class="foot">
+    安装方式：上传音库 zip（内含 manifest.json + units/），或给一个 zip 链接由插件后端下载；装好后会重建试听。
+    也可以把音库目录放进插件的 banks/，或在「插件 → 配置」里设置音库根目录。
+  </div>
+</section>
+
+<div class="toast" id="toast"></div>
+<script src="./js/api.js"></script>
+<script src="./js/common.js"></script>
+<script src="./js/gallery.js"></script>
+<script src="./js/banks.js"></script>
+<script src="./js/main.js"></script>
+</body>
+</html>

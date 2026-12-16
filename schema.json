@@ -1,0 +1,131 @@
+{
+  "sessions": {
+    "name": "Enabled Sessions",
+    "type": "multi_select",
+    "source": "session",
+    "allow_custom": true,
+    "default": [],
+    "hint": "Only these sessions get an Animalese voice message next to the text reply. Leave empty to keep the plugin silent.",
+    "locales": {
+      "zh": {
+        "name": "启用会话",
+        "hint": "只有名单里的会话会在回复文本的同时发送动物语语音；留空则不发送任何语音"
+      }
+    }
+  },
+  "profile": {
+    "name": "Voice Profile",
+    "type": "string",
+    "default": "procedural",
+    "hint": "Preset name under profiles/ (e.g. procedural, xiaoyi), or a .json path. Presets whose voice bank is missing are hidden on the plugin page.",
+    "locales": {
+      "zh": {
+        "name": "音色预设",
+        "hint": "profiles/ 下的预设名（如 procedural、xiaoyi），或 .json 路径；音库缺失的预设不会出现在插件页面里"
+      }
+    }
+  },
+  "bank": {
+    "name": "Voice Bank Directory",
+    "type": "string",
+    "default": "",
+    "hint": "Override the bank declared by the preset. Relative paths resolve against the plugin directory, then the plugin data directory.",
+    "locales": {
+      "zh": {
+        "name": "音库目录",
+        "hint": "覆盖预设自带的音库；相对路径先按插件目录解析，再按插件数据目录解析，留空跟随预设"
+      }
+    }
+  },
+  "bank_root": {
+    "name": "Voice Bank Root",
+    "type": "string",
+    "default": "",
+    "hint": "When a preset cannot find its own bank, look it up by directory name here.",
+    "locales": {
+      "zh": {
+        "name": "音库根目录",
+        "hint": "预设找不到自己的音库时，按音库目录名在这里找"
+      }
+    }
+  },
+  "bank_feed": {
+    "name": "Downloadable Bank Catalog",
+    "type": "string",
+    "default": "",
+    "hint": "http(s) link or local path of a catalog.json; the plugin page lists its banks for one-click install. Leave empty to hide the list.",
+    "locales": {
+      "zh": {
+        "name": "音库目录（可下载列表）",
+        "hint": "catalog.json 的 http(s) 链接或本地路径；页面会列出里面的音库并支持一键安装，留空则不显示"
+      }
+    }
+  },
+  "pitch_hz": {
+    "name": "Pitch (Hz)",
+    "type": "float",
+    "default": 380,
+    "hint": "Target pitch, 200-700; overrides the preset value.",
+    "locales": {
+      "zh": { "name": "音高（Hz）", "hint": "目标音高，200-700；预设自带的值会被这里覆盖" }
+    }
+  },
+  "speed": {
+    "name": "Speed (syllables/s)",
+    "type": "float",
+    "default": 13,
+    "hint": "Maximum syllables per second, 6-20.",
+    "locales": {
+      "zh": { "name": "语速（音节/秒）", "hint": "每秒最多多少个音节，6-20" }
+    }
+  },
+  "pitch_jitter": {
+    "name": "Pitch Jitter",
+    "type": "float",
+    "default": 0.2,
+    "hint": "Random pitch variation per syllable, 0-1.",
+    "locales": {
+      "zh": { "name": "音高抖动", "hint": "每个音节的随机音高变化，0-1" }
+    }
+  },
+  "tone_amount": {
+    "name": "Tone Amount",
+    "type": "float",
+    "default": 0.35,
+    "hint": "Amplitude of the Mandarin tone contour, 0-1.",
+    "locales": {
+      "zh": { "name": "声调强度", "hint": "普通话四声曲线的幅度，0-1" }
+    }
+  },
+  "pause_scale": {
+    "name": "Pause Scale",
+    "type": "float",
+    "default": 1,
+    "hint": "Multiplier for punctuation pauses, 0.5-2.",
+    "locales": {
+      "zh": { "name": "停顿倍率", "hint": "标点停顿的倍数，0.5-2" }
+    }
+  },
+  "gain": {
+    "name": "Gain",
+    "type": "float",
+    "default": 0.9,
+    "hint": "Output peak gain, 0.3-1.",
+    "locales": {
+      "zh": { "name": "音量", "hint": "输出峰值增益，0.3-1" }
+    }
+  },
+  "timbre": {
+    "name": "Timbre",
+    "type": "string",
+    "options": ["bank", "flat", "warm", "bright", "dark"],
+    "default": "bank",
+    "hint": "Voice banks already carry their own EQ, so keep bank for them.",
+    "locales": {
+      "zh": {
+        "name": "音色倾斜",
+        "hint": "bank / flat / warm / bright / dark；音库已自带 EQ，通常保持 bank"
+      }
+    }
+  }
+}

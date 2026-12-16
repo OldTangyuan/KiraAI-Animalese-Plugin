@@ -1,0 +1,12 @@
+{
+  "name": "xiaoyi-low",
+  "bank": "../banks/zh-xiaoyi",
+  "pitch_hz": 350,
+  "speed": 12,
+  "pitch_jitter": 0.25,
+  "tone_amount": 0.4,
+  "pause_scale": 1.1,
+  "gain": 0.9,
+  "timbre": "warm",
+  "seed": 0
+}

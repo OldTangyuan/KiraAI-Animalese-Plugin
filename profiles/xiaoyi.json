@@ -1,0 +1,12 @@
+{
+  "name": "xiaoyi",
+  "bank": "../banks/zh-xiaoyi",
+  "pitch_hz": 380,
+  "speed": 13,
+  "pitch_jitter": 0.2,
+  "tone_amount": 0.35,
+  "pause_scale": 1.0,
+  "gain": 0.9,
+  "timbre": "bank",
+  "seed": 0
+}
