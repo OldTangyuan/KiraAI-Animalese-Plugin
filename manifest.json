@@ -4,7 +4,7 @@
   "version": "0.1.0",
   "author": "EchoFrame (ported to KiraAI)",
   "description": "Send an Animalese-style voice message alongside every text reply in the sessions you enable",
-  "repo": null,
+  "repo": "https://github.com/OldTangyuan/KiraAI-Animalese-Plugin",
   "tags": ["tts", "voice", "chat"],
   "locales": {
     "zh": {
