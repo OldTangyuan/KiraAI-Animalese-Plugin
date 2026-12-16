@@ -1,4 +1,4 @@
 numpy>=1.26
-pyworld>=0.3      # 压平音高（可选，但强烈建议）
 edge-tts>=7       # Edge 朗读音色（需要联网）
 miniaudio>=1.59   # 解码 Edge 返回的 mp3（无需 ffmpeg）
+pyworld>=0.3      # 压平音高（可选，但强烈建议）
